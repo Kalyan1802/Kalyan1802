@@ -8,9 +8,9 @@
 
 # Hi, I'm Yernagula Kalyan Kumar! 👋
 
-### Computational Biologist | Bioinformatics | Systems Biology | Computational Oncology
+### Computational Systems Biologist
 
-Interested in computational approaches to understanding biological systems and disease mechanisms.
+Who is interested in computational approaches to understanding biological systems and disease mechanisms.
 ---
 
 ## 🧬 About Me
