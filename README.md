@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="computational-biology-banner.png"
+       alt="Yernagula Kalyan Kumar - Computational Biology"
+       width="100%">
+</p>
+
+---
+
 # Hi, I'm Yernagula Kalyan Kumar! 👋
 
 ### Computational Biologist | Bioinformatics | Systems Biology | Computational Oncology
