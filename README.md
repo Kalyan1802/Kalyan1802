@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="computational-biology-banner.png"
+  <img src="e7536bef-96f1-479a-a45e-cfff8eee8123.png"
        alt="Yernagula Kalyan Kumar - Computational Biology"
        width="100%">
 </p>
