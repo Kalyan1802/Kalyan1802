@@ -10,10 +10,7 @@
 
 ### Computational Biologist | Bioinformatics | Systems Biology | Computational Oncology
 
-I am a Biotechnology postgraduate from **National Institute of Technology, Warangal (NITW)**, passionate about understanding complex biological systems through computational approaches, mathematical modelling and data-driven research.
-
-My interests lie at the intersection of **Biology, Computer Science and Mathematics**, where I explore how computational tools can help uncover biological mechanisms, identify potential biomarkers and understand disease-associated molecular networks.
-
+Interested in computational approaches to understanding biological systems and disease mechanisms.
 ---
 
 ## 🧬 About Me
@@ -39,11 +36,9 @@ My interests lie at the intersection of **Biology, Computer Science and Mathemat
 
 **M.Tech Dissertation | NIT Warangal**
 
-- Developed a disease-associated molecular network using CellDesigner.
-- Explored molecular interactions and regulatory mechanisms involved in Small Cell Lung Cancer.
-- Investigated potential biomarkers and important network regulators.
-- Explored immune checkpoint-related mechanisms and their relevance to cancer biology.
-- Interested in extending the work through computational network analysis and mathematical modelling.
+- Molecular network development using CellDesigner.
+- Analysis of molecular interactions and regulatory mechanisms.
+- Exploration of potential biomarkers and immune checkpoints.
 
 ---
 
@@ -57,36 +52,9 @@ My interests lie at the intersection of **Biology, Computer Science and Mathemat
 
 ### Computational Biology & Research Tools
 
-- CellDesigner
-- Cytoscape
-- CytoHubba
+- CellDesigner, Cytoscape, CytoHubba
 - Machine Learning
 - Statistical Analysis of Biological Data
-
-### Data Analysis & Visualization
-
-- Power BI
-- Microsoft Excel
-- MATLAB
-- Python
-- R
-
-### Currently Learning
-
-- Advanced Python
-- RNA-seq Data Analysis
-- Deep Learning
-
-
----
-
-## 🎓 Education
-
-**Master of Technology – Biotechnology**
-National Institute of Technology, Warangal | 2022–2024
-
-**Bachelor of Technology – Biotechnology**
-Lovely Professional University | 2017-2021
 
 ---
 
